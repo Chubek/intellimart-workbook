@@ -1,0 +1,6 @@
+id,source,destination,pieces
+e1,supplier,shelf,120
+e2,shelf,customer,15
+e3,shelf,transit,20
+e4,shelf,waste,4
+e5,shelf,customer,5
